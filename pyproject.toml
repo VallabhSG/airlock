@@ -1,0 +1,21 @@
+[project]
+name = "airlock"
+version = "0.1.0"
+description = "A safety layer between AI agents and a CRM"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "psycopg[binary]>=3.3.10",
+    "httpx2>=2.18.1",  # the HubSpot adapter's HTTP client (ADR 0002)
+    "psycopg-pool>=3.3.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

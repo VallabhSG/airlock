@@ -1,0 +1,8 @@
+Second live test against the HubSpot developer test account, 20 Dec 2026 (approved by Vallabh), after the fifth-pass fixes. 1 passed, 14 s.
+- account time zone: US/Eastern
+- one deal PATCH took 0.87 s
+- our write's history entry: (1797711094949, '2031-02-15', 'INTEGRATION'); HubSpot marks a service-key write as sourceType INTEGRATION
+- a same-value write left no history entry and did not move updatedAt
+- note search filtered by the deal's association found the marker after 5.8 s (settle_delay 120 s); the note body ended with the exact marker
+- creating a note associated with the deal moved the deal's updatedAt (field-level versions make this harmless)
+- the deal read back exactly as before after the restore

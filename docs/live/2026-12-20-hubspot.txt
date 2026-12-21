@@ -1,0 +1,8 @@
+Live test against the HubSpot developer test account, 20 Dec 2026 (approved by Vallabh). 1 passed, 12 s.
+- account time zone: US/Eastern
+- one deal PATCH took 0.63 s
+- our write's property-history timestamp equals the updatedAt the write returned (1797707222715 both)
+- a same-value write left no new history entry
+- a new note's marker was found by search after 5.9 s (settle_delay 120 s)
+- creating a note associated with the deal moved the deal's updatedAt
+- the finally block restored the deal's close date and amount without error

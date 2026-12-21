@@ -1,0 +1,9 @@
+Third live test against the HubSpot developer test account, 20 Dec 2026 (approved by Vallabh), after the independent review's fixes. 1 passed, 17 s.
+- account time zone: US/Eastern
+- one deal PATCH took 0.69 s
+- an agent's close date 2031-02-15 is stored by HubSpot as '2031-02-15T05:00:00Z', midnight in US/Eastern, and reads back as 2031-02-15
+- our write's history entry: (1797744035981, '2031-02-15', 'INTEGRATION', sourceId '67905260'); whether that sourceId identifies this service key needs a second key to compare against
+- a same-value write left no history entry and did not move updatedAt
+- note search found the marker after 8.6 s (earlier runs 5.9 s and 5.8 s; settle_delay 120 s)
+- creating a note associated with the deal moved the deal's updatedAt
+- the deal read back exactly as before after the restore
